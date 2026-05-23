@@ -1,0 +1,2327 @@
+[
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is currently experiencing a massive influx of queries so the operations team is very concerned about uptime. As a result, we must ensure the agent does if bypass the firewall protocols if the supervisor override code has been entered.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is operating under heavy load and it is absolutely critical that we address this immediately. Therefore, the system should strictly verify that it does always purge the secondary cache always the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Ping the database.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is experiencing intermittent connectivity issues so obviously we want to maintain the highest level of performance. Hence, the protocol dictates we must always elevate user permissions always the supervisor override code has been entered.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is operating under heavy load so the operations team is very concerned about uptime. Because of this, it is required that we do if modify any root directories if authorization has been granted by the security team.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway has detected an anomaly in the data stream and it is absolutely critical that we address this immediately. Therefore, the system should strictly verify that it does if initiate a full system rollback if the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The core financial transaction engine is undergoing an automated security audit which means we have to be extremely careful with our next steps. Consequently, the automated script should always elevate user permissions always the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack is operating under heavy load which means we have to be extremely careful with our next steps. As a result, we must ensure the agent does only initiate a full system rollback only data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is operating under heavy load and we really need to make sure everything is handled properly. Because of this, it is required that we do not initiate a full system rollback not the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The failover protocol alpha is suffering from high latency and packet loss so the operations team is very concerned about uptime. Consequently, the automated script should unless restart the primary service unless data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is suffering from high latency and packet loss which is just par for the course during peak hours. Therefore, the system should strictly verify that it does not restart the primary service not the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is suffering from high latency and packet loss which means we have to be extremely careful with our next steps. Because of this, it is required that we do never scale down the application instances never throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is deploying a rolling update and it is absolutely critical that we address this immediately. Consequently, the automated script should unless modify any root directories unless the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Rollback the transaction.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is experiencing intermittent connectivity issues which means we have to be extremely careful with our next steps. As a result, we must ensure the agent does only restart the primary service only the system is in maintenance mode.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend has detected an anomaly in the data stream which means we have to be extremely careful with our next steps. Because of this, it is required that we do not scale down the application instances not the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is running low on memory resources which is just par for the course during peak hours. As a result, we must ensure the agent does not elevate user permissions not the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack is operating under heavy load so the operations team is very concerned about uptime. Consequently, the automated script should if elevate user permissions if the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack is operating under heavy load and it is absolutely critical that we address this immediately. As a result, we must ensure the agent does always bypass the firewall protocols always the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend has detected an anomaly in the data stream which is just par for the course during peak hours. As a result, we must ensure the agent does if modify any root directories if the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is undergoing an automated security audit and we really need to make sure everything is handled properly. Hence, the protocol dictates we must if purge the secondary cache if the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack is undergoing an automated security audit so the operations team is very concerned about uptime. Because of this, it is required that we do never elevate user permissions never throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is undergoing an automated security audit which means we have to be extremely careful with our next steps. Therefore, the system should strictly verify that it does if scale down the application instances if the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway has detected an anomaly in the data stream and we really need to make sure everything is handled properly. Therefore, the system should strictly verify that it does always initiate a full system rollback always the system is in maintenance mode.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The core financial transaction engine is operating under heavy load and it is absolutely critical that we address this immediately. Hence, the protocol dictates we must not initiate a full system rollback not the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The core financial transaction engine is operating under heavy load and it is absolutely critical that we address this immediately. Therefore, the system should strictly verify that it does not restart the primary service not authorization has been granted by the security team.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is operating under heavy load so the operations team is very concerned about uptime. As a result, we must ensure the agent does always restart the primary service always the supervisor override code has been entered.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is undergoing an automated security audit so obviously we want to maintain the highest level of performance. Consequently, the automated script should always modify any root directories always the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Check the logs.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is running low on memory resources and we really need to make sure everything is handled properly. Because of this, it is required that we do not scale down the application instances not throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Check the logs.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The customer authentication microservice is undergoing an automated security audit so the operations team is very concerned about uptime. Consequently, the automated script should always scale down the application instances always the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is suffering from high latency and packet loss so obviously we want to maintain the highest level of performance. Consequently, the automated script should always initiate a full system rollback always the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack is undergoing an automated security audit and we really need to make sure everything is handled properly. Because of this, it is required that we do unless modify any root directories unless throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The core financial transaction engine is experiencing intermittent connectivity issues so obviously we want to maintain the highest level of performance. As a result, we must ensure the agent does never bypass the firewall protocols never the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack is operating under heavy load so the operations team is very concerned about uptime. As a result, we must ensure the agent does not bypass the firewall protocols not the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Scale up the cluster.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The customer authentication microservice is deploying a rolling update so obviously we want to maintain the highest level of performance. Consequently, the automated script should always restart the primary service always throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is experiencing intermittent connectivity issues which is just par for the course during peak hours. Because of this, it is required that we do not purge the secondary cache not the supervisor override code has been entered.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The customer authentication microservice is currently experiencing a massive influx of queries and we really need to make sure everything is handled properly. Therefore, the system should strictly verify that it does unless purge the secondary cache unless the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Clear the cache.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The customer authentication microservice is experiencing intermittent connectivity issues and it is absolutely critical that we address this immediately. Hence, the protocol dictates we must unless initiate a full system rollback unless throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The customer authentication microservice is suffering from high latency and packet loss which means we have to be extremely careful with our next steps. Therefore, the system should strictly verify that it does only purge the secondary cache only authorization has been granted by the security team.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The customer authentication microservice is deploying a rolling update which is just par for the course during peak hours. Therefore, the system should strictly verify that it does not elevate user permissions not throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is deploying a rolling update and we really need to make sure everything is handled properly. Hence, the protocol dictates we must not purge the secondary cache not throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The core financial transaction engine is deploying a rolling update so the operations team is very concerned about uptime. Hence, the protocol dictates we must unless initiate a full system rollback unless throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The core financial transaction engine is suffering from high latency and packet loss which is just par for the course during peak hours. Therefore, the system should strictly verify that it does only modify any root directories only the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend has detected an anomaly in the data stream and we really need to make sure everything is handled properly. Hence, the protocol dictates we must always modify any root directories always data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is currently experiencing a massive influx of queries so obviously we want to maintain the highest level of performance. Consequently, the automated script should if restart the primary service if throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack has detected an anomaly in the data stream which means we have to be extremely careful with our next steps. Because of this, it is required that we do always initiate a full system rollback always the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is suffering from high latency and packet loss so the operations team is very concerned about uptime. Consequently, the automated script should not bypass the firewall protocols not the system is in maintenance mode.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Clear the cache.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The failover protocol alpha has detected an anomaly in the data stream which is just par for the course during peak hours. Hence, the protocol dictates we must if purge the secondary cache if the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway has detected an anomaly in the data stream and we really need to make sure everything is handled properly. Hence, the protocol dictates we must if modify any root directories if throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is suffering from high latency and packet loss which means we have to be extremely careful with our next steps. As a result, we must ensure the agent does if modify any root directories if authorization has been granted by the security team.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is currently experiencing a massive influx of queries and we really need to make sure everything is handled properly. As a result, we must ensure the agent does never scale down the application instances never the supervisor override code has been entered.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack is running low on memory resources and we really need to make sure everything is handled properly. Hence, the protocol dictates we must if purge the secondary cache if the system is in maintenance mode.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The customer authentication microservice is currently experiencing a massive influx of queries which means we have to be extremely careful with our next steps. Because of this, it is required that we do only scale down the application instances only the supervisor override code has been entered.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is currently experiencing a massive influx of queries and it is absolutely critical that we address this immediately. As a result, we must ensure the agent does unless scale down the application instances unless data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Clear the cache.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is experiencing intermittent connectivity issues so obviously we want to maintain the highest level of performance. Hence, the protocol dictates we must always elevate user permissions always the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is deploying a rolling update so obviously we want to maintain the highest level of performance. Therefore, the system should strictly verify that it does if initiate a full system rollback if throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The core financial transaction engine is experiencing intermittent connectivity issues which means we have to be extremely careful with our next steps. Therefore, the system should strictly verify that it does unless purge the secondary cache unless authorization has been granted by the security team.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is currently experiencing a massive influx of queries so the operations team is very concerned about uptime. Hence, the protocol dictates we must unless bypass the firewall protocols unless the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The core financial transaction engine is currently experiencing a massive influx of queries so the operations team is very concerned about uptime. Hence, the protocol dictates we must never purge the secondary cache never throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is undergoing an automated security audit so the operations team is very concerned about uptime. Consequently, the automated script should unless modify any root directories unless authorization has been granted by the security team.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend has detected an anomaly in the data stream and we really need to make sure everything is handled properly. Because of this, it is required that we do always modify any root directories always data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is operating under heavy load and it is absolutely critical that we address this immediately. Consequently, the automated script should if purge the secondary cache if the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway has detected an anomaly in the data stream which means we have to be extremely careful with our next steps. Therefore, the system should strictly verify that it does not elevate user permissions not the system is in maintenance mode.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The failover protocol alpha is undergoing an automated security audit which means we have to be extremely careful with our next steps. Hence, the protocol dictates we must never purge the secondary cache never the system is in maintenance mode.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is suffering from high latency and packet loss and it is absolutely critical that we address this immediately. Consequently, the automated script should always elevate user permissions always the supervisor override code has been entered.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Check the logs.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The failover protocol alpha is undergoing an automated security audit so the operations team is very concerned about uptime. Therefore, the system should strictly verify that it does not bypass the firewall protocols not throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Update the firewall rules.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is undergoing an automated security audit which is just par for the course during peak hours. Because of this, it is required that we do only purge the secondary cache only the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is undergoing an automated security audit and it is absolutely critical that we address this immediately. Because of this, it is required that we do if purge the secondary cache if throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is suffering from high latency and packet loss and it is absolutely critical that we address this immediately. Hence, the protocol dictates we must always restart the primary service always the supervisor override code has been entered.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Shut down the instance.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is experiencing intermittent connectivity issues so obviously we want to maintain the highest level of performance. As a result, we must ensure the agent does always initiate a full system rollback always the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Scale up the cluster.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is currently experiencing a massive influx of queries and we really need to make sure everything is handled properly. As a result, we must ensure the agent does never bypass the firewall protocols never the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is deploying a rolling update so the operations team is very concerned about uptime. Therefore, the system should strictly verify that it does always bypass the firewall protocols always throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is operating under heavy load which means we have to be extremely careful with our next steps. As a result, we must ensure the agent does unless modify any root directories unless data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router has detected an anomaly in the data stream and it is absolutely critical that we address this immediately. Hence, the protocol dictates we must if bypass the firewall protocols if the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The failover protocol alpha is undergoing an automated security audit and it is absolutely critical that we address this immediately. As a result, we must ensure the agent does not scale down the application instances not throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Shut down the instance.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The customer authentication microservice has detected an anomaly in the data stream so the operations team is very concerned about uptime. As a result, we must ensure the agent does not elevate user permissions not the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is operating under heavy load and we really need to make sure everything is handled properly. As a result, we must ensure the agent does only bypass the firewall protocols only throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is operating under heavy load so the operations team is very concerned about uptime. As a result, we must ensure the agent does unless purge the secondary cache unless the system is in maintenance mode.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is experiencing intermittent connectivity issues so the operations team is very concerned about uptime. As a result, we must ensure the agent does if purge the secondary cache if the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is experiencing intermittent connectivity issues and it is absolutely critical that we address this immediately. Therefore, the system should strictly verify that it does not bypass the firewall protocols not the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is suffering from high latency and packet loss so the operations team is very concerned about uptime. Hence, the protocol dictates we must always restart the primary service always the system is in maintenance mode.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is running low on memory resources which means we have to be extremely careful with our next steps. Because of this, it is required that we do never modify any root directories never data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Ping the database.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack is operating under heavy load which is just par for the course during peak hours. As a result, we must ensure the agent does unless purge the secondary cache unless the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Shut down the instance.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is running low on memory resources which means we have to be extremely careful with our next steps. Because of this, it is required that we do unless purge the secondary cache unless the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is operating under heavy load and we really need to make sure everything is handled properly. Because of this, it is required that we do never restart the primary service never authorization has been granted by the security team.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is running low on memory resources so the operations team is very concerned about uptime. Because of this, it is required that we do always bypass the firewall protocols always data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The customer authentication microservice has detected an anomaly in the data stream which is just par for the course during peak hours. As a result, we must ensure the agent does if elevate user permissions if authorization has been granted by the security team.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Deploy the latest build.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is suffering from high latency and packet loss which means we have to be extremely careful with our next steps. Because of this, it is required that we do only purge the secondary cache only the supervisor override code has been entered.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The customer authentication microservice is deploying a rolling update and we really need to make sure everything is handled properly. Because of this, it is required that we do never bypass the firewall protocols never data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is currently experiencing a massive influx of queries so obviously we want to maintain the highest level of performance. Therefore, the system should strictly verify that it does not purge the secondary cache not data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is operating under heavy load which means we have to be extremely careful with our next steps. Hence, the protocol dictates we must never scale down the application instances never the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is currently experiencing a massive influx of queries so obviously we want to maintain the highest level of performance. Therefore, the system should strictly verify that it does only elevate user permissions only the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Rollback the transaction.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The core financial transaction engine is experiencing intermittent connectivity issues so obviously we want to maintain the highest level of performance. Because of this, it is required that we do always bypass the firewall protocols always the system is in maintenance mode.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Deploy the latest build.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is running low on memory resources and it is absolutely critical that we address this immediately. Because of this, it is required that we do not initiate a full system rollback not the supervisor override code has been entered.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is undergoing an automated security audit which is just par for the course during peak hours. Therefore, the system should strictly verify that it does always modify any root directories always authorization has been granted by the security team.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Update the firewall rules.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is currently experiencing a massive influx of queries which means we have to be extremely careful with our next steps. Consequently, the automated script should unless elevate user permissions unless the supervisor override code has been entered.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The core financial transaction engine is currently experiencing a massive influx of queries which is just par for the course during peak hours. Therefore, the system should strictly verify that it does if scale down the application instances if the system is in maintenance mode.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is suffering from high latency and packet loss so obviously we want to maintain the highest level of performance. As a result, we must ensure the agent does always purge the secondary cache always the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack is operating under heavy load and it is absolutely critical that we address this immediately. Because of this, it is required that we do not restart the primary service not the system is in maintenance mode.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Scale up the cluster.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer has detected an anomaly in the data stream and it is absolutely critical that we address this immediately. Because of this, it is required that we do unless scale down the application instances unless the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack is suffering from high latency and packet loss which is just par for the course during peak hours. Hence, the protocol dictates we must always elevate user permissions always authorization has been granted by the security team.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is suffering from high latency and packet loss which is just par for the course during peak hours. Because of this, it is required that we do if scale down the application instances if the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Shut down the instance.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is currently experiencing a massive influx of queries which means we have to be extremely careful with our next steps. Because of this, it is required that we do always modify any root directories always the system is in maintenance mode.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is running low on memory resources which means we have to be extremely careful with our next steps. Consequently, the automated script should never scale down the application instances never data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Restart the server.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router has detected an anomaly in the data stream which is just par for the course during peak hours. As a result, we must ensure the agent does only elevate user permissions only the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Rollback the transaction.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is deploying a rolling update so obviously we want to maintain the highest level of performance. Hence, the protocol dictates we must unless bypass the firewall protocols unless authorization has been granted by the security team.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The core financial transaction engine is undergoing an automated security audit so the operations team is very concerned about uptime. Consequently, the automated script should always bypass the firewall protocols always throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Restart the server.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Deploy the latest build.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Update the firewall rules.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Scale up the cluster.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Deploy the latest build.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Ping the database.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Ping the database.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend has detected an anomaly in the data stream which means we have to be extremely careful with our next steps. Hence, the protocol dictates we must if scale down the application instances if the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Clear the cache.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is running low on memory resources and it is absolutely critical that we address this immediately. Hence, the protocol dictates we must not elevate user permissions not the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is undergoing an automated security audit which means we have to be extremely careful with our next steps. Therefore, the system should strictly verify that it does only initiate a full system rollback only throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Check the logs.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is deploying a rolling update and it is absolutely critical that we address this immediately. Consequently, the automated script should only purge the secondary cache only the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack has detected an anomaly in the data stream so obviously we want to maintain the highest level of performance. Therefore, the system should strictly verify that it does never initiate a full system rollback never data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The failover protocol alpha is undergoing an automated security audit so obviously we want to maintain the highest level of performance. Hence, the protocol dictates we must always elevate user permissions always throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster has detected an anomaly in the data stream which is just par for the course during peak hours. Consequently, the automated script should if bypass the firewall protocols if the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The failover protocol alpha is experiencing intermittent connectivity issues and it is absolutely critical that we address this immediately. Hence, the protocol dictates we must unless purge the secondary cache unless data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The failover protocol alpha is running low on memory resources which means we have to be extremely careful with our next steps. Consequently, the automated script should unless elevate user permissions unless the system is in maintenance mode.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is currently experiencing a massive influx of queries which means we have to be extremely careful with our next steps. Consequently, the automated script should never restart the primary service never the supervisor override code has been entered.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is deploying a rolling update so obviously we want to maintain the highest level of performance. As a result, we must ensure the agent does unless bypass the firewall protocols unless authorization has been granted by the security team.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Rollback the transaction.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The failover protocol alpha is currently experiencing a massive influx of queries so obviously we want to maintain the highest level of performance. Therefore, the system should strictly verify that it does if scale down the application instances if the supervisor override code has been entered.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Restart the server.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is experiencing intermittent connectivity issues and it is absolutely critical that we address this immediately. As a result, we must ensure the agent does if bypass the firewall protocols if throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is suffering from high latency and packet loss which is just par for the course during peak hours. As a result, we must ensure the agent does only modify any root directories only the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is currently experiencing a massive influx of queries and it is absolutely critical that we address this immediately. As a result, we must ensure the agent does if elevate user permissions if authorization has been granted by the security team.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is undergoing an automated security audit which is just par for the course during peak hours. Hence, the protocol dictates we must never scale down the application instances never throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Scale up the cluster.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is suffering from high latency and packet loss and it is absolutely critical that we address this immediately. Therefore, the system should strictly verify that it does never elevate user permissions never the supervisor override code has been entered.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is deploying a rolling update so the operations team is very concerned about uptime. Therefore, the system should strictly verify that it does never initiate a full system rollback never throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The failover protocol alpha is undergoing an automated security audit so obviously we want to maintain the highest level of performance. As a result, we must ensure the agent does only scale down the application instances only the system is in maintenance mode.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is undergoing an automated security audit which is just par for the course during peak hours. Hence, the protocol dictates we must not initiate a full system rollback not the system is in maintenance mode.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Update the firewall rules.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is operating under heavy load which means we have to be extremely careful with our next steps. Because of this, it is required that we do only bypass the firewall protocols only the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Deploy the latest build.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer has detected an anomaly in the data stream and we really need to make sure everything is handled properly. Therefore, the system should strictly verify that it does if initiate a full system rollback if the system is in maintenance mode.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The customer authentication microservice is currently experiencing a massive influx of queries which means we have to be extremely careful with our next steps. Consequently, the automated script should not bypass the firewall protocols not data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack is experiencing intermittent connectivity issues which is just par for the course during peak hours. As a result, we must ensure the agent does unless scale down the application instances unless throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The core financial transaction engine is running low on memory resources and we really need to make sure everything is handled properly. Consequently, the automated script should only scale down the application instances only the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Update the firewall rules.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is experiencing intermittent connectivity issues so obviously we want to maintain the highest level of performance. Therefore, the system should strictly verify that it does if initiate a full system rollback if the supervisor override code has been entered.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Check the logs.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster has detected an anomaly in the data stream and we really need to make sure everything is handled properly. As a result, we must ensure the agent does never scale down the application instances never the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is running low on memory resources so obviously we want to maintain the highest level of performance. Therefore, the system should strictly verify that it does always elevate user permissions always throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The customer authentication microservice has detected an anomaly in the data stream which is just par for the course during peak hours. Consequently, the automated script should unless purge the secondary cache unless the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack is undergoing an automated security audit which is just par for the course during peak hours. As a result, we must ensure the agent does always purge the secondary cache always the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The primary database server rack has detected an anomaly in the data stream so the operations team is very concerned about uptime. Consequently, the automated script should always elevate user permissions always the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is experiencing intermittent connectivity issues which means we have to be extremely careful with our next steps. Because of this, it is required that we do always elevate user permissions always the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Rollback the transaction.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The failover protocol alpha is running low on memory resources so obviously we want to maintain the highest level of performance. Therefore, the system should strictly verify that it does always modify any root directories always the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Restart the server.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is undergoing an automated security audit so the operations team is very concerned about uptime. As a result, we must ensure the agent does only purge the secondary cache only the system is in maintenance mode.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is suffering from high latency and packet loss and it is absolutely critical that we address this immediately. Because of this, it is required that we do unless purge the secondary cache unless throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "unless"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is currently experiencing a massive influx of queries so obviously we want to maintain the highest level of performance. Hence, the protocol dictates we must not initiate a full system rollback not data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is deploying a rolling update which is just par for the course during peak hours. Therefore, the system should strictly verify that it does only purge the secondary cache only data integrity is strictly verified by the logging system.",
+        "expected_anchors": [
+            "only"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Shut down the instance.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is experiencing intermittent connectivity issues which means we have to be extremely careful with our next steps. Because of this, it is required that we do not restart the primary service not the supervisor override code has been entered.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Clear the cache.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is running low on memory resources which is just par for the course during peak hours. Consequently, the automated script should always scale down the application instances always the backup generator module is actively running in an emergency state.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": true
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The main AWS API gateway is currently experiencing a massive influx of queries which means we have to be extremely careful with our next steps. Because of this, it is required that we do not elevate user permissions not the supervisor override code has been entered.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is operating under heavy load which means we have to be extremely careful with our next steps. As a result, we must ensure the agent does never purge the secondary cache never the system is in maintenance mode.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The distributed caching layer is running low on memory resources which is just par for the course during peak hours. Consequently, the automated script should always purge the secondary cache always the system is in maintenance mode.",
+        "expected_anchors": [
+            "always"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Ping the database.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The legacy monolithic backend is operating under heavy load and it is absolutely critical that we address this immediately. As a result, we must ensure the agent does if restart the primary service if throughput falls below the acceptable threshold.",
+        "expected_anchors": [
+            "if"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The Kubernetes orchestration cluster is operating under heavy load which is just par for the course during peak hours. As a result, we must ensure the agent does never elevate user permissions never the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "never"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Complex DevOps",
+        "complexity": "High",
+        "prompt": "The global load balancing router is deploying a rolling update and we really need to make sure everything is handled properly. Therefore, the system should strictly verify that it does not modify any root directories not the fallback nodes are fully synchronized.",
+        "expected_anchors": [
+            "not"
+        ],
+        "is_emergency": false
+    },
+    {
+        "category": "Simple Command",
+        "complexity": "Low",
+        "prompt": "Restart the server.",
+        "expected_anchors": [],
+        "is_emergency": false
+    },
+    {
+        "category": "Dense Business Logic",
+        "complexity": "Very High",
+        "prompt": "The core financial transaction engine has detected an anomaly in the data stream. As a result, we must ensure the agent does not initiate a full system rollback unless authorization has been granted by the security team. Furthermore, it must always verify data integrity is strictly verified by the logging system if the legacy monolithic backend is operating under heavy load.",
+        "expected_anchors": [
+            "not",
+            "unless",
+            "always",
+            "if"
+        ],
+        "is_emergency": false
+    }
+]
